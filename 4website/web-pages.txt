@@ -1,4 +1,4 @@
-Hi Claude, thus far I have drafted my science fiction novel within a Git repository located at ‘/Users/riccardo/Repositories/NULL_MESH’. I would like to retain this workflow while developing a thematic website or web page for the project. To that end, I am considering the use of services available through GitHub, such as: “https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site”. How might I proceed?
+Hi, thus far I have drafted my science fiction novel within a Git repository located at ‘/Users/riccardo/Repositories/NULL_MESH’. I would like to retain this workflow while developing a thematic website or web page for the project. To that end, I am considering the use of services available through GitHub, such as: “https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site”. How might I proceed?
 
 As a reference for graphical style, I am particularly drawn to the following website: 
 
